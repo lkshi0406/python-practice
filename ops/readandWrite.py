@@ -1,0 +1,5 @@
+f = open("ex.txt","r+")
+f.write("hello , this is a new line")
+data = f.read()
+print(data)
+f.close()
