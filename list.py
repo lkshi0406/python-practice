@@ -1,0 +1,6 @@
+numbers = list(map(int, input("enter the numbers: ").split()))
+print(numbers[0])
+print(numbers[2])
+print(numbers[-1])
+print(numbers[-2])
+print(numbers[0:3])

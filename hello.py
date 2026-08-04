@@ -1,0 +1,6 @@
+name = input("enter name")
+age = input("enter age")
+college = input("enter college")
+print("Hello "+name+"!")
+print("You are "+age+" years old.")
+print("You are studying in "+college+".")
